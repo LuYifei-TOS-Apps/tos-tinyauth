@@ -1,7 +1,7 @@
 {
   "id": "tinyauth",
-  "recipe": "tinyauth-v1",
-  "version": "5.2.0.1",
+  "recipe": "tinyauth-v2",
+  "version": "5.2.0.2",
   "publisher": "Lu Yifei",
   "help": "https://github.com/LuYifei-TOS-Apps/tos-tinyauth#readme",
   "official": "https://github.com/tinyauthapp/tinyauth",
@@ -13,21 +13,21 @@
       "auth": "Tinyauth contributors",
       "descript": "Provide a sign-in service for apps behind a reverse proxy.",
       "important": "Sign-in service on NAS loopback port 19180. Set a DNS hostname through a reverse proxy.",
-      "release_note": "First TOS release with local credentials and persistent sessions."
+      "release_note": "Declare the non-root numeric identity for every container."
     },
     "zh-cn": {
       "name": "Tinyauth",
       "auth": "Tinyauth contributors",
       "descript": "为反向代理后的应用提供登录服务。",
       "important": "登录服务使用 NAS 本机回环端口 19180。请配置反向代理和访问域名。",
-      "release_note": "首次发布 TOS 版本，支持本地凭据及持久会话。"
+      "release_note": "为每个容器声明非 root 的数字 UID 和 GID。"
     },
     "zh-hk": {
       "name": "Tinyauth",
       "auth": "Tinyauth contributors",
       "descript": "為反向代理後的應用程式提供登入服務。",
       "important": "登入服務使用 NAS 本機迴環連接埠 19180。請設定反向代理及存取網域。",
-      "release_note": "首次發佈 TOS 版本，支援本機憑證及持久工作階段。"
+      "release_note": "為每個容器宣告非 root 的數字 UID 和 GID。"
     }
   }
 }
